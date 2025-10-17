@@ -1,4 +1,4 @@
 # Learn-demo
 This is my first git Repository
 <hr>
-Author : Tsubasa
+Author : Tsubasa Naidu
